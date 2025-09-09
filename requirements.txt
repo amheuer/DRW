@@ -1,0 +1,7 @@
+xgboost
+pytorch
+numpy
+pandas
+scikit-learn
+jupyter
+torch
